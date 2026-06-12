@@ -1,0 +1,144 @@
+{
+  "clientes": [
+    {
+      "idClient": "123456",
+      "pin": "1234",
+      "nombre": "Juan Pérez",
+      "empresa": "Constructora Pérez SRL",
+      "cuentas": [
+        {
+          "numeroCuenta": "1002003001",
+          "tipo": "Ahorros Estándar",
+          "saldo": 155000,
+          "moneda": "DOP"
+        },
+        {
+          "numeroCuenta": "1002003002",
+          "tipo": "Corriente Business Pro",
+          "saldo": 1500000,
+          "moneda": "DOP"
+        }
+      ],
+      "tarjetas": [
+        {
+          "numeroTarjeta": "4111222233334582",
+          "tipo": "Aura Start",
+          "limite": 150000,
+          "disponible": 150000,
+          "balanceAlCorte": 0,
+          "puntos": 120
+        },
+        {
+          "numeroTarjeta": "5412750099002222",
+          "tipo": "Aura Business Pro",
+          "limite": 800000,
+          "disponible": 800000,
+          "balanceAlCorte": 0,
+          "puntos": 450
+        }
+      ],
+      "transacciones": [
+        {
+          "id": "REF-398425",
+          "fecha": "2026-06-12T18:50:10.112Z",
+          "descripcion": "Transferencia mismo banco al beneficiario Maria Rodriguez",
+          "monto": -20000,
+          "tipo": "Debito",
+          "estado": "Completado"
+        },
+        {
+          "id": "DES-800040",
+          "fecha": "2026-06-12T18:48:27.495Z",
+          "descripcion": "Desembolso Préstamo Personal Aura Bank",
+          "monto": 150000,
+          "tipo": "Credito",
+          "estado": "Completado"
+        },
+        {
+          "id": "TX10001",
+          "fecha": "2026-06-11T14:32:00Z",
+          "descripcion": "Depósito de Apertura Aura Bank",
+          "monto": 25000,
+          "tipo": "Credito",
+          "estado": "Completado"
+        },
+        {
+          "id": "TX10002",
+          "fecha": "2026-06-12T09:15:00Z",
+          "descripcion": "Transferencia de fondos de capital de trabajo",
+          "monto": 1500000,
+          "tipo": "Credito",
+          "estado": "Completado"
+        }
+      ],
+      "seguros": [
+        "Seguro de Mascotas"
+      ]
+    },
+    {
+      "idClient": "654321",
+      "pin": "4321",
+      "nombre": "María Rodríguez",
+      "empresa": "",
+      "cuentas": [
+        {
+          "numeroCuenta": "1002003003",
+          "tipo": "Ahorros Estándar",
+          "saldo": 105000,
+          "moneda": "DOP"
+        },
+        {
+          "numeroCuenta": "1002003004",
+          "tipo": "Corriente Business Pro",
+          "saldo": 450000,
+          "moneda": "DOP"
+        }
+      ],
+      "tarjetas": [
+        {
+          "numeroTarjeta": "4111222233339999",
+          "tipo": "Aura Select",
+          "limite": 50000,
+          "disponible": 48000,
+          "balanceAlCorte": 2000,
+          "puntos": 95
+        },
+        {
+          "numeroTarjeta": "4111222233333333",
+          "tipo": "Aura Pet-Friendly",
+          "limite": 30000,
+          "disponible": 30000,
+          "balanceAlCorte": 0,
+          "puntos": 10
+        }
+      ],
+      "transacciones": [
+        {
+          "id": "REF-398425",
+          "fecha": "2026-06-12T18:50:10.113Z",
+          "descripcion": "Transferencia recibida de Juan Pérez por concepto de: Transferencia de prueba",
+          "monto": 20000,
+          "tipo": "Credito",
+          "estado": "Completado"
+        },
+        {
+          "id": "TX20001",
+          "fecha": "2026-06-10T10:00:00Z",
+          "descripcion": "Depósito de Apertura Ahorros",
+          "monto": 85000,
+          "tipo": "Credito",
+          "estado": "Completado"
+        },
+        {
+          "id": "TX20002",
+          "fecha": "2026-06-11T11:00:00Z",
+          "descripcion": "Depósito de Apertura Business",
+          "monto": 450000,
+          "tipo": "Credito",
+          "estado": "Completado"
+        }
+      ],
+      "seguros": []
+    }
+  ]
+}

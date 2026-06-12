@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WaterBank | Banca Digital Premium Universitaria</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="bg-zinc-950 text-zinc-100 flex flex-col min-h-screen">
+
+  <!-- Header Include -->
+  <%- include('partials/header') %>
+
+  <!-- Hero Section -->
+  <section class="relative py-24 md:py-36 px-6 overflow-hidden border-b border-zinc-900">
+    <div class="max-w-5xl mx-auto text-center space-y-8 relative z-10">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-900 border border-zinc-800 text-xs font-semibold text-sky-400">
+        <span class="w-1.5 h-1.5 rounded-full bg-sky-400 animate-pulse"></span>
+        Banca Digital Universitaria Premium
+      </div>
+      <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-none text-zinc-100">
+        Simplicidad ejecutiva.<br>
+        <span class="text-sky-gradient">Experiencia Premium.</span>
+      </h1>
+      <p class="text-zinc-400 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+        WaterBank redefine las finanzas de los profesionales del mañana. Estructura y controla tus fondos bajo un entorno ultra-minimalista y ágil.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
+        <a href="/login" class="w-full sm:w-auto px-8 py-3.5 rounded-lg btn-sky-minimal text-sm font-bold shadow-md text-center">
+          Iniciar Sesión
+        </a>
+        <a href="#tarjetas" class="w-full sm:w-auto px-8 py-3.5 rounded-lg border border-zinc-800 text-zinc-300 hover:text-zinc-100 hover:border-zinc-700 text-sm font-semibold text-center transition-all">
+          Explorar Productos
+        </a>
+      </div>
+    </div>
+    <!-- Subtle background glows -->
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-sky-500/5 blur-[120px] rounded-full pointer-events-none"></div>
+  </section>
+
+  <!-- Catálogo de Tarjetas -->
+  <section id="tarjetas" class="py-20 px-6 max-w-7xl mx-auto w-full space-y-16">
+    <div class="text-center space-y-4 max-w-2xl mx-auto">
+      <h2 class="text-3xl font-bold tracking-tight text-zinc-100">Nuestras Tarjetas</h2>
+      <p class="text-zinc-400 text-sm leading-relaxed">
+        Una colección exclusiva diseñada para cubrir desde tus primeros consumos de estudio hasta soluciones transaccionales corporativas y protección especial para tus mascotas.
+      </p>
+    </div>
+
+    <!-- Grid de Tarjetas (6 Variedades) -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Water Start -->
+      <div class="bg-zinc-900 border border-zinc-800/80 rounded-xl p-6 flex flex-col justify-between hover:border-sky-500/20 transition-all duration-300 group">
+        <div class="space-y-6">
+          <div class="card-aura-base card-aura-start shadow-sm">
+            <!-- Esquina Transversal Tricolor -->
+            <div class="card-tricolor-stripe">
+              <div class="stripe-blue"></div>
+              <div class="stripe-white"></div>
+              <div class="stripe-red"></div>
+            </div>
+            <div class="flex justify-between items-start">
+              <span class="text-xs font-bold tracking-wider opacity-85">WATER START</span>
+              <div class="card-chip"></div>
+            </div>
+            <div class="text-right">
+              <span class="text-sm font-semibold opacity-75">Crédito</span>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <h3 class="text-lg font-bold text-zinc-100">Water Start</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">
+              Diseñada para estudiantes que inician su historial crediticio. Cero costos de anualidad, control de gastos digital en tiempo real y seguro de compras básicas incorporado.
+            </p>
+          </div>
+        </div>
+        <div class="pt-6 border-t border-zinc-800/60 mt-6 flex justify-between items-center text-xs">
+          <span class="text-zinc-500">Anualidad: RD$ 0</span>
+          <span class="text-sky-400 font-semibold group-hover:underline">Banca Estudiantil</span>
+        </div>
+      </div>
+
+      <!-- Water Select -->
+      <div class="bg-zinc-900 border border-zinc-800/80 rounded-xl p-6 flex flex-col justify-between hover:border-sky-500/20 transition-all duration-300 group">
+        <div class="space-y-6">
+          <div class="card-aura-base card-aura-select shadow-sm">
+            <!-- Esquina Transversal Tricolor -->
+            <div class="card-tricolor-stripe">
+              <div class="stripe-blue"></div>
+              <div class="stripe-white"></div>
+              <div class="stripe-red"></div>
+            </div>
+            <div class="flex justify-between items-start">
+              <span class="text-xs font-bold tracking-wider opacity-85">WATER SELECT</span>
+              <div class="card-chip"></div>
+            </div>
+            <div class="text-right">
+              <span class="text-sm font-semibold opacity-75">Crédito</span>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <h3 class="text-lg font-bold text-zinc-100">Water Select</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">
+              El siguiente paso para optimizar tus consumos cotidianos. Tasa preferencial y un programa activo del 3% de cashback en supermercados, farmacias y estaciones de combustible.
+            </p>
+          </div>
+        </div>
+        <div class="pt-6 border-t border-zinc-800/60 mt-6 flex justify-between items-center text-xs">
+          <span class="text-zinc-500">Cashback: 3%</span>
+          <span class="text-sky-400 font-semibold group-hover:underline">Tasa Preferencial</span>
+        </div>
+      </div>
+
+      <!-- Water Black Elite -->
+      <div class="bg-zinc-900 border border-zinc-800/80 rounded-xl p-6 flex flex-col justify-between hover:border-sky-500/30 transition-all duration-300 group">
+        <div class="space-y-6">
+          <div class="card-aura-base card-aura-elite shadow-sm">
+            <!-- Esquina Transversal Tricolor -->
+            <div class="card-tricolor-stripe">
+              <div class="stripe-blue"></div>
+              <div class="stripe-white"></div>
+              <div class="stripe-red"></div>
+            </div>
+            <div class="flex justify-between items-start">
+              <span class="text-xs font-bold tracking-wider opacity-85 text-sky-400 font-bold">WATER BLACK ELITE</span>
+              <div class="card-chip"></div>
+            </div>
+            <div class="text-right">
+              <span class="text-sm font-semibold text-sky-400">Crédito</span>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <h3 class="text-lg font-bold text-zinc-100 flex items-center gap-2">
+              Water Black Elite
+              <span class="px-2 py-0.5 rounded bg-sky-500/10 border border-sky-500/20 text-[10px] text-sky-400 font-bold">TOP</span>
+            </h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">
+              El pináculo de nuestra oferta financiera. Límites elevados, acceso ilimitado a salones VIP en aeropuertos, servicio de concierge 24/7 y cobertura de seguro de viajes internacional.
+            </p>
+          </div>
+        </div>
+        <div class="pt-6 border-t border-zinc-800/60 mt-6 flex justify-between items-center text-xs">
+          <span class="text-zinc-500">Concierge: 24/7</span>
+          <span class="text-sky-400 font-semibold group-hover:underline">Banca Privada</span>
+        </div>
+      </div>
+
+      <!-- Water Ahorro -->
+      <div class="bg-zinc-900 border border-zinc-800/80 rounded-xl p-6 flex flex-col justify-between hover:border-sky-500/20 transition-all duration-300 group">
+        <div class="space-y-6">
+          <div class="card-aura-base card-aura-ahorro shadow-sm">
+            <!-- Esquina Transversal Tricolor -->
+            <div class="card-tricolor-stripe">
+              <div class="stripe-blue"></div>
+              <div class="stripe-white"></div>
+              <div class="stripe-red"></div>
+            </div>
+            <div class="flex justify-between items-start">
+              <span class="text-xs font-bold tracking-wider opacity-85">WATER AHORRO</span>
+              <div class="card-chip"></div>
+            </div>
+            <div class="text-right">
+              <span class="text-sm font-semibold opacity-75">Débito</span>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <h3 class="text-lg font-bold text-zinc-100">Water Ahorro</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">
+              Vinculada directamente a tu cuenta de ahorros estándar. Exenta de cargos por manejo de cuenta y con acceso a nuestra herramienta digital de metas de ahorro automatizadas.
+            </p>
+          </div>
+        </div>
+        <div class="pt-6 border-t border-zinc-800/60 mt-6 flex justify-between items-center text-xs">
+          <span class="text-zinc-500">Manejo: RD$ 0</span>
+          <span class="text-sky-400 font-semibold group-hover:underline">Metas de Ahorro</span>
+        </div>
+      </div>
+
+      <!-- Water Business Pro -->
+      <div class="bg-zinc-900 border border-zinc-800/80 rounded-xl p-6 flex flex-col justify-between hover:border-sky-500/20 transition-all duration-300 group">
+        <div class="space-y-6">
+          <div class="card-aura-base card-aura-business shadow-sm">
+            <!-- Esquina Transversal Tricolor -->
+            <div class="card-tricolor-stripe">
+              <div class="stripe-blue"></div>
+              <div class="stripe-white"></div>
+              <div class="stripe-red"></div>
+            </div>
+            <div class="flex justify-between items-start">
+              <span class="text-xs font-bold tracking-wider opacity-85">WATER BUSINESS PRO</span>
+              <div class="card-chip"></div>
+            </div>
+            <div class="text-right">
+              <span class="text-sm font-semibold opacity-75">Débito</span>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <h3 class="text-lg font-bold text-zinc-100">Water Business Pro</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">
+              Diseñada específicamente para administrar fondos empresariales. Límites transaccionales extendidos, retiros sin cargo y categorización digital de gastos corporativos.
+            </p>
+          </div>
+        </div>
+        <div class="pt-6 border-t border-zinc-800/60 mt-6 flex justify-between items-center text-xs">
+          <span class="text-zinc-500">Límites: Extendidos</span>
+          <span class="text-sky-400 font-semibold group-hover:underline">Uso Corporativo</span>
+        </div>
+      </div>
+
+      <!-- Water Pet-Friendly -->
+      <div class="bg-zinc-900 border border-zinc-800/80 rounded-xl p-6 flex flex-col justify-between hover:border-sky-500/20 transition-all duration-300 group">
+        <div class="space-y-6">
+          <div class="card-aura-base card-aura-pet shadow-sm">
+            <!-- Esquina Transversal Tricolor -->
+            <div class="card-tricolor-stripe">
+              <div class="stripe-blue"></div>
+              <div class="stripe-white"></div>
+              <div class="stripe-red"></div>
+            </div>
+            <div class="flex justify-between items-start">
+              <span class="text-xs font-bold tracking-wider opacity-85 text-sky-400 font-bold">WATER PET-FRIENDLY</span>
+              <div class="card-chip"></div>
+            </div>
+            <div class="text-right">
+              <span class="text-sm font-semibold text-sky-400">Débito</span>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <h3 class="text-lg font-bold text-zinc-100 flex items-center gap-2">
+              Water Pet-Friendly
+              <span class="px-2 py-0.5 rounded bg-sky-500/10 border border-sky-500/20 text-[10px] text-sky-400 font-bold">ÚNICA</span>
+            </h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">
+              Protección para tus perros y gatos. Incluye seguro veterinario de emergencias médicas, 15% de descuento en tiendas y clínicas veterinarias y donación de compras a refugios locales.
+            </p>
+          </div>
+        </div>
+        <div class="pt-6 border-t border-zinc-800/60 mt-6 flex justify-between items-center text-xs">
+          <span class="text-zinc-500">Descuentos: 15%</span>
+          <span class="text-sky-400 font-semibold group-hover:underline">Seguro de Mascotas</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Sección de Seguros Integrados -->
+  <section id="prestamos-seguros" class="py-20 bg-zinc-900 border-t border-b border-zinc-900 px-6">
+    <div class="max-w-7xl mx-auto w-full space-y-16">
+      <div class="text-center space-y-4 max-w-2xl mx-auto">
+        <h2 class="text-3xl font-bold tracking-tight text-zinc-100">Soluciones de Protección</h2>
+        <p class="text-zinc-400 text-sm leading-relaxed">
+          Coberturas integrales configurables directamente desde tu banca digital. Protege lo que más importa con cotizaciones transparentes e inmediatas.
+        </p>
+      </div>
+
+      <!-- Grid de 4 Seguros -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Seguro de Vida -->
+        <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-6 space-y-4">
+          <div class="w-10 h-10 rounded-lg bg-sky-500/10 flex items-center justify-center text-sky-400 border border-sky-500/20">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+          </div>
+          <h3 class="text-lg font-bold text-zinc-100">Seguro de Vida</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed">
+            Respaldo y protección familiar con cobertura global ante cualquier imprevisto de salud.
+          </p>
+        </div>
+
+        <!-- Seguro de Vehículos -->
+        <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-6 space-y-4">
+          <div class="w-10 h-10 rounded-lg bg-sky-500/10 flex items-center justify-center text-sky-400 border border-sky-500/20">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>
+          </div>
+          <h3 class="text-lg font-bold text-zinc-100">Seguro de Vehículos</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed">
+            Asistencia vial prémium 24/7 y cobertura de daños propios con talleres autorizados.
+          </p>
+        </div>
+
+        <!-- Seguro de Hogar -->
+        <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-6 space-y-4">
+          <div class="w-10 h-10 rounded-lg bg-sky-500/10 flex items-center justify-center text-sky-400 border border-sky-500/20">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+          </div>
+          <h3 class="text-lg font-bold text-zinc-100">Seguro de Hogar</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed">
+            Protección integral contra siniestros, incendios, robos e incidentes domésticos.
+          </p>
+        </div>
+
+        <!-- Seguro de Mascotas -->
+        <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-6 space-y-4">
+          <div class="w-10 h-10 rounded-lg bg-sky-500/10 flex items-center justify-center text-sky-400 border border-sky-500/20">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+          <h3 class="text-lg font-bold text-zinc-100">Seguro de Mascotas</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed">
+            Cobertura veterinaria completa para vacunas, consultas y cirugías de emergencia.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Include -->
+  <%- include('partials/footer') %>
+
+</body>
+</html>
